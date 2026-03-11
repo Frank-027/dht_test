@@ -18,7 +18,7 @@ def get_valid_datetime():
 try:
     conn = mariadb.connect(
         user = "frank027",
-        password = "Ihve1108&",
+        password = "*******",
         host = "192.168.0.35",
         port = 3306,
         database = "dht11_data"
